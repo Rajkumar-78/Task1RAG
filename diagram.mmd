@@ -1,0 +1,5 @@
+flowchart LR
+    A[User question] --> B[Retrieve relevant policy facts]
+    B --> C[Build prompt with question + facts]
+    C --> D[LLM]
+    D --> E[Grounded answer]
